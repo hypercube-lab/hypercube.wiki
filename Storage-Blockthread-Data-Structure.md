@@ -1,4 +1,4 @@
-# Blockthread
+# Blockthread Data Structure
 
 A blockchain is formed when all consecutive blocks from a block that has reached finality, all the way back to the genesis block, unite to form a linear chain that is generally referred to as the blockchain. To keep the network running until then, the miner is responsible for maintaining all potentially viable chains, which are referred to as forks. Detailed explanation of the method by which forks spontaneously develop as a result of alpha node rotation may be found in the section on fork creation. A miner's ability to cope with forks until blocks are completed is facilitated by the use of the blockthread data structure described here.
 

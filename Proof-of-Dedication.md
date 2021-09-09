@@ -77,6 +77,6 @@ HyperCube will determine the contribution value of the node to the network based
 
 **Community**
 
-HyperCube supports the entire SPS ecosystem, and users with SPS tokens can get a higher D-Value. Considering the number of users who have strong social connections with each other on HyperCube, how often they interact with friends, their dedication to each other, and the volume of transactions between them, it can be determined that this node will be very advantageous in the competition of the bookkeeping node , Will get higher rewards. If you are a high-profile project party on HyperCube, a key opinion leader (KOL) who often interacts with fans, or a community leader with excellent operational capabilities, then D-Value rewards may be very beneficial to your account balance.
+HyperCube supports the entire SPS ecosystem, and users with SPS tokens can get a higher D-Value. Considering the number of users who have strong social connections with each other on HyperCube, how often they interact with friends, their dedication to each other, and the volume of transactions between them, it can be determined that this node will be very advantageous in the competition of the bookkeeping node , Will get higher rewards. If you are a high-profile project party on HyperCube, a key opinion alphanode (KOL) who often interacts with fans, or a community alphanode with excellent operational capabilities, then D-Value rewards may be very beneficial to your account balance.
 
 

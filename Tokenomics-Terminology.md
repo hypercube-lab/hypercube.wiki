@@ -35,9 +35,9 @@ The rate of return (aka interest) earned on XPZ staked on the network. It is oft
 
 The rate of return (also known as interest) on XPZ staked on the network. It is frequently expressed as an annualized rate (e.g. "the network staking yield is currently percent 10 percent per year").
 
-- Validators and token holders who want to delegate their tokens to avoid token dilution due to inflation are particularly interested in staking yield (the extent of which is discussed below).
+- miners and token holders who want to delegate their tokens to avoid token dilution due to inflation are particularly interested in staking yield (the extent of which is discussed below).
 
-- 100% of inflationary issuances will be distributed to staked token holders in proportion to their staked XPZ, as well as validators who will charge a commission on the rewards earned by their delegated XPZ.
+- 100% of inflationary issuances will be distributed to staked token holders in proportion to their staked XPZ, as well as miners who will charge a commission on the rewards earned by their delegated XPZ.
 
     - With the introduction of Evernet Keeper into the economy, there may be future consideration for an additional split of inflation issuance.
 

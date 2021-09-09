@@ -1,6 +1,11 @@
-# HyperCube DeFi Engine
+# XRC Standard
 
-HyperCube provides a solid support for DeFi Development.Additionally, as part of the HyperCube project, we've developed a new on-chain programming environment called XRexx, which is every bit as powerful as Solidity while also being much more auditable and scalable. Additionally, it promotes significantly improved software development methods. As an illustration of the strength of on-chain programming in HyperCube, and how it varies from Solidity, I'll provide a summary of how it allows fully decentralized exchange while providing substantial protections against miner/farmer extracted value in this article (MEV). In addition, I will discuss the advantages of using automated market makers (AMMs) in HyperCube trading.
+XRC is an acronym for XPZ Request for Comments and is defined as XPZ Request for Comments. XRCs are blockchain-based application standards, such tokens, tokens, name registries, and package formats, which can contain many things. The author of an XRC must properly document their standard and must educate and empower the community to use their standard.
+To ensure smooth and uniform integration of tokens, which interact with various applications and smart contracts, into systems, a standard set of functionalities for a token type must be included.
+To date, the most popular standard has been the XRC20, which enables it easy to create, use, and trade Ethereum-based tokens.
+XRC20 defines a protocol that helps to create tokens and programs in the XPZ virtual machine (XVM). It's completely ERC-20 compliant.
+
+***
 
 ## XRC20 Standard 
 
@@ -10,7 +15,29 @@ One of the most important tools for doing business in HyperCube is the use of XR
 
 One of the additional pieces of functionality that our XRC20 currency implementation makes possible is the ability to make 'offers' to other users. Suppose you wish to exchange some HyperCube for some of an XRC20 currency. You might create an incomplete transaction in which some HyperCube is burned and some of the XRC20 coin is printed. The transaction itself will be void, but you may take your offer and submit it to an exchange, or send an email copy of it to a friend, or post it on Reddit. It will be possible for whoever receives it to accept the offer by creating their own partial transaction, which prints a counterbalancing amount of HyperCube and burns a counterbalancing amount of XRC20 coin, and combining it with yours to form a valid transaction that will be recorded on the blockchain. Considering that in HyperCube everything in a block occurs concurrently, the money are effectively transferred in a single step from one input to the other output, and there is never a point at which there are too many coins in the system. In reality, it is feasible for a third party to handle the bookkeeping of numerous offers involving a number of different assets, and as long as the totals line up, everything will go through as planned.
 
-## XRC55
+
+
+***
+
+
+## XRC77 Standard
+
+The following standard enables the creation of a standardized API for non-fungible tokens within smart contracts. This standard defines the fundamental functionality required to track and transfer NFTs.
+We examined both private ownership and transaction of NFTs as well as consignment to third-party brokers/wallets/auctioneers ("operators"). Non-financial tokens (NFTs) can be used to represent ownership of digital or physical assets. We evaluated a wide variety of assets, and we're sure you'll think of many more:
+
+- Physical property – residences, one-of-a-kind artwork
+
+- Virtual collectibles – one-of-a-kind cat images, collectible cards
+
+- Assets with a "negative value" — loans, obligations, and other responsibilities
+
+By and large, each house is unique, and no two kittens are same. NFTs are distinct from one another, and you must track their ownership separately.
+
+
+
+***
+
+## XRC155
 
 ### Standard Mass Transfers
 

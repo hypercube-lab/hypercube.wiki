@@ -6,7 +6,7 @@ A HyperPool is a group of miners who collaborate to serve client transactions wh
 
 Before starting any miners, a genesis config must be created. The configuration makes use of two public keys, a mint and a bootstrap miner. The miner in possession of the bootstrap miner's private key is in charge of appending the first entries to the ledger. It loads the mint's account into its internal state. That account will contain the number of native tokens specified in the genesis configuration. After that, the second miner contacts the bootstrap miner to register as a miner. Additional miners can then register with any registered pool member.
 
-A miner receives all entries from the leader and votes to confirm the validity of those entries. The miner is expected to save the votes after they have been cast. When the miner notices that there are a sufficient number of copies, it deletes its copy.
+A miner receives all entries from the alphanode and votes to confirm the validity of those entries. The miner is expected to save the votes after they have been cast. When the miner notices that there are a sufficient number of copies, it deletes its copy.
 
 ## Becoming a member of a HyperPool
 
@@ -14,13 +14,13 @@ Miners join the pool by sending registration messages to the pool's control plan
 
 ## Transacting with a HyperPool
 
-Clients send transactions to the Transaction Processing Unit (TPU) port of any miner. If the node is acting as a miner, it sends the transaction to the designated leader. If the node is in the leader role, it bundles incoming transactions, timestamps them, creates an entry, and pushes them onto the data plane of the pool. Once on the data plane, miner nodes validate the transactions, effectively appending them to the ledger.
+Clients send transactions to the Transaction Processing Unit (TPU) port of any miner. If the node is acting as a miner, it sends the transaction to the designated alphanode. If the node is in the alphanode role, it bundles incoming transactions, timestamps them, creates an entry, and pushes them onto the data plane of the pool. Once on the data plane, miner nodes validate the transactions, effectively appending them to the ledger.
 
 ## Transaction Confirmation
 
 A HyperCube pool can confirm transactions in subseconds for up to 150 nodes, with plans to scale up to hundreds of thousands of nodes. Once fully implemented, confirmation times are expected to increase only in proportion to the logarithm of the number of miners, where the base of the logarithm is very large. If the base is one thousand, for example, it means that confirmation will take three network hops plus the time it takes the slowest miner in a supermajority to vote for the first thousand nodes. Confirmation increases by one network hop for the next million nodes.
 
-According to HyperCube, confirmation is the period of time between when the leader timestamps a new entry and when it recognizes a supermajority of ledger votes.
+According to HyperCube, confirmation is the period of time between when the alphanode timestamps a new entry and when it recognizes a supermajority of ledger votes.
 
 Once a gossip network reaches a certain size, it becomes far too slow to achieve subsecond confirmation. The time it takes to send messages to all nodes is proportional to the number of nodes multiplied by the square of the number of nodes. If a blockchain wants to achieve low confirmation and uses a gossip network, it will be forced to centralize to a small number of nodes.
 
@@ -34,8 +34,8 @@ Scalable confirmation can be achieved by combining the following techniques:
 
 - Repetition the previous step until all nodes have all batches.
 
-HyperCube rotates leaders at predetermined intervals known as slots. Each leader may only submit entries during the time allotted to them. As a result, the leader timestamps transactions so that miners can look up the designated leader's public key. The leader then signs the timestamp so that a miner can verify it, proving that the signer is the owner of the designated leader's public key.
+HyperCube rotates alphanodes at predetermined intervals known as slots. Each alphanode may only submit entries during the time allotted to them. As a result, the alphanode timestamps transactions so that miners can look up the designated alphanode's public key. The alphanode then signs the timestamp so that a miner can verify it, proving that the signer is the owner of the designated alphanode's public key.
 
-Following that, transactions are divided into batches so that a node can send transactions to multiple parties without having to duplicate them. If the leader needed to send 60 transactions to six nodes, it would divide the collection into batches of ten transactions and send one to each node. This enables the leader to send 60 transactions over the wire rather than 60 transactions for each node. Each node then distributes its batch to its peers. Once all six batches have been collected, the node reconstructs the original set of 60 transactions.
+Following that, transactions are divided into batches so that a node can send transactions to multiple parties without having to duplicate them. If the alphanode needed to send 60 transactions to six nodes, it would divide the collection into batches of ten transactions and send one to each node. This enables the alphanode to send 60 transactions over the wire rather than 60 transactions for each node. Each node then distributes its batch to its peers. Once all six batches have been collected, the node reconstructs the original set of 60 transactions.
 
-A batch of transactions can only be split so many times before the header information consumes the majority of network bandwidth. At the time of writing, the approach has scaled up to about 150 miners. To scale to hundreds of thousands of miners, each node can apply the same technique as the leader node to another set of equal-sized nodes. Turbine Block Propogation is the name we give to this technique.
+A batch of transactions can only be split so many times before the header information consumes the majority of network bandwidth. At the time of writing, the approach has scaled up to about 150 miners. To scale to hundreds of thousands of miners, each node can apply the same technique as the alphanode node to another set of equal-sized nodes. Turbine Block Propogation is the name we give to this technique.

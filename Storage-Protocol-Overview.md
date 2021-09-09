@@ -2,12 +2,11 @@
 
 HyperCube提出了一系列去中心化的链上存储协议和基础架构，帮助HyperCube的开发者快速、低成本的开发区块链应用。
 
-## AGAMENON protocol.
+## Agamenon Protocol
 
 AGAMENON is a powerful new protocol for storing data perpetually, immutably, and securely on a decentralized permanent network. AGAMENON's economic model, which is similar to proof of work in concept, allows for permanent data preservation. This strategy effectively establishes an "endowment" for each stored piece of information, rewarding those with the longest storage and recall times. As a result, payment for data storage on AGAMENON is a one-time transaction with no recurring costs, fees, or technological maintenance, resulting in data storage that is permanent.
 
 It should be mentioned that AGAMENON is not pricey; however, short-term data storage is more expensive — this is since data stored on AGAMENON is permanent. The HyperCube network's ledger conversion data and indexes will be totally kept on AGAMENON, and future development work will support richer indexes.
-
 
 ## Blockc Thread 
 

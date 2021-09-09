@@ -1,4 +1,4 @@
-# HyperCube DeFi Solves MEV Problem
+# XRexx Solves MEV Problem
 
 
 ## What is MEV?
