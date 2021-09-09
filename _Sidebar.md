@@ -32,6 +32,17 @@
 
 [**Mining**](https://github.com/hypercube-lab/hypercube/wiki)
 
+- [**Hardware Specification**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Hardware-Spec)
+
+- [**Mining Colleterial**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Collaterials)
+
+- [Processing Pipeline**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Collaterials)
+
+
+
+
+
+
 
 
 
