@@ -1,6 +1,6 @@
-# XPZ链上存储
+# Storage
 
-HyperCube提出了一系列去中心化的链上存储协议和基础架构，帮助HyperCube的开发者快速、低成本的开发区块链应用。
+HyperCube has proposed a series of decentralized on-chain storage protocols and infrastructure to help HyperCube developers develop blockchain applications quickly and at low cost.
 
 ## Agamenon Protocol
 

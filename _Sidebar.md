@@ -30,7 +30,7 @@
 
 
 
-[**Mining**](https://github.com/hypercube-lab/hypercube/wiki)
+[**Mining**](https://github.com/hypercube-lab/hypercube/wiki/Mining)
 
 - [**Hardware Specification**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Hardware-Spec)
 
@@ -44,12 +44,18 @@
 
 - [**Rotation**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Alphanode-Rotation)
 
+- [**Fork**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Fork-Overview)
+
+    - [**Branch Control**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Fork-Branch-Control)
+
+    - [**Miner Fork**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Miner-Fork)
+
+- [**Miner Sync**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Miner-Sync)
 
 
+[**Storage**](https://github.com/hypercube-lab/hypercube/wiki/Storage-Protocol-Overview)
 
-
-
-[**Storage**](https://github.com/hypercube-lab/hypercube/wiki)
+- [**Data Structure**](https://github.com/hypercube-lab/hypercube/wiki/Storage-Blockthread-Data-Structure)
 
 [**Build**](https://github.com/hypercube-lab/hypercube/wiki)
 
