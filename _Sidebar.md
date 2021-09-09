@@ -9,24 +9,24 @@
 
 
 
-[**Proof of Dedecation**](https://github.com/hypercube-lab/hypercube/wiki)
+[**Proof of Dedecation**](https://github.com/hypercube-lab/hypercube/wiki/Proof-of-Dedication)
 
 
 
-[**Network**](https://github.com/hypercube-lab/hypercube/wiki)
+[**Network**](https://github.com/hypercube-lab/hypercube/wiki/Network-Minos-Protocol)
 
-- [**Minos Protocol**](https://github.com/hypercube-lab/hypercube/wiki)
+- [**Minos Protocol**](https://github.com/hypercube-lab/hypercube/wiki/Network-Minos-Protocol)
 
-- [**Cross Chain**](https://github.com/hypercube-lab/hypercube/wiki)
+- [**Cross Chain**](https://github.com/hypercube-lab/hypercube/wiki/Network-Cross-Chain)
 
 
-[**Tokenomics**](https://github.com/hypercube-lab/hypercube/wiki)
+[**Tokenomics**](https://github.com/hypercube-lab/hypercube/wiki/Tokenomics-Overview)
 
-- [**Terminology**](https://github.com/hypercube-lab/hypercube/wiki)
+- [**Terminology**](https://github.com/hypercube-lab/hypercube/wiki/Tokenomics-Terminology)
 
-- [**Supply Time Table**](https://github.com/hypercube-lab/hypercube/wiki)
+- [**Supply Time Table**](https://github.com/hypercube-lab/hypercube/wiki/Tokenomics-Supply-Time-Table)
 
-- [**Tailored Staking Yield**](https://github.com/hypercube-lab/hypercube/wiki)
+- [**Tailored Staking Yield**](https://github.com/hypercube-lab/hypercube/wiki/Tokenomics-Tailored-Staking-Yield)
 
 
 
