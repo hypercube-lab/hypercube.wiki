@@ -36,10 +36,13 @@
 
 - [**Mining Colleterial**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Collaterials)
 
-- [**Processing Pipeline**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Collaterials)
+- [**Processing Pipeline**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Node-Categories)
 
+- [**HyperPool**](https://github.com/hypercube-lab/hypercube/wiki/Mining-HyperPool)
 
+- [**Alpha Node**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Alphanode)
 
+- [**Rotation**](https://github.com/hypercube-lab/hypercube/wiki/Mining-Alphanode-Rotation)
 
 
 
