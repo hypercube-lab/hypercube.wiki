@@ -10,6 +10,7 @@ Access games and gaming assets of any blockchain from a single user dashboard.
 
 ## Play to Earn 
 
+Users can earn XRC-Token or XPZ coin either in the HyperGame platform itself, or the DApps, or NFTs crated by other users.
 
 ## Yield Guild
 

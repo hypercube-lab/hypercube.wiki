@@ -57,8 +57,30 @@
 
 - [**Data Structure**](https://github.com/hypercube-lab/hypercube/wiki/Storage-Blockthread-Data-Structure)
 
-[**Build**](https://github.com/hypercube-lab/hypercube/wiki)
+[**Build**](https://github.com/hypercube-lab/hypercube/wiki/Build-Overview)
 
-[**Metaverse**](https://github.com/hypercube-lab/hypercube/wiki)
+- [**XRC-Standard**](https://github.com/hypercube-lab/hypercube/wiki/Build-XRC-Standard)
 
-[**SocialDapp**](https://github.com/hypercube-lab/hypercube/wiki)
+- [**XVM**](https://github.com/hypercube-lab/hypercube/wiki/Build-XVM)
+
+- [**DeFi-Overview**](https://github.com/hypercube-lab/hypercube/wiki/Build-DeFi-Overview)
+
+- [**DeFi-XRexx**](https://github.com/hypercube-lab/hypercube/wiki/Build-DeFi-XRexx)
+
+- [**DEX-Advantage**](https://github.com/hypercube-lab/hypercube/wiki/Build-DeFi-DEX-Advantage)
+
+[**Metaverse**](https://github.com/hypercube-lab/hypercube/wiki/Metaverse-HyperVerse)
+
+-  [**DEX-Advantage**](https://github.com/hypercube-lab/hypercube/wiki/Metaverse-MetaPlant) 
+
+-  [**MetaData-Manager**](https://github.com/hypercube-lab/hypercube/wiki/Metaverse-MetaData-Manager) 
+
+-  [**NFT-Extension**](https://github.com/hypercube-lab/hypercube/wiki/Metaverse-NFT-Extension) 
+
+-  [**DAppLink**](https://github.com/hypercube-lab/hypercube/wiki/Metaverse-DAppLink) 
+
+-  [**ATHENA-SDK**](https://github.com/hypercube-lab/hypercube/wiki/Metaverse-ATHENA-SDK) 
+
+-  [**GameFi**](https://github.com/hypercube-lab/hypercube/wiki/Metaverse-GameFi) 
+
+[**SocialDapp**](https://github.com/hypercube-lab/hypercube/wiki/SocialDapp)
