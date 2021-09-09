@@ -32,5 +32,5 @@ A node handles items in a pull response the same way it handles new data in a pu
 
 ### PURGING
 
-Nodes retain prior versions of values (those updated by a pull or push) and expired values (those older than MINO_PULL_CRDS_TIMEOUT_MS) in purged_values (things I recently had). Nodes purge purged_values that are older than 5 * MINO_PULL_CRDS_TIMEOUT_MS.
+Nodes retain prior versions of values (those updated by a pull or push) and expired values (those older than MINO_PULL_BLCKTHRD_TIMEOUT_MS) in purged_values (things I recently had). Nodes purge purged_values that are older than 5 * MINO_PULL_BLCKTHRD_TIMEOUT_MS.
 
