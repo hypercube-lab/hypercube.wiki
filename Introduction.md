@@ -34,9 +34,11 @@ Proof-of-work-based systems, such as Bitcoin and Ethereum, can process approxima
 
 Since its inception, the HyperCube team—composed of pioneering technical experts from IEEE, Amazon, Netflix, Intel, Netscape, and Google—has been focusing on the technology needed to build HyperCube to meet these breakthrough performance standards.
 
-## Who are the partners of HyperCube (XPZ) public chain?
+## Partners of HyperCube
 
 As a result, the team independently developed the world's first cross-chain traceability and anti-counterfeiting system based on blockchain technology with a multi-industry and multi-chain architecture, and is committed to creating information transparency, collaboration efficiency, and value using the blockchain trusted network architecture. High-speed transmission of multi-chain traceability value information ecological environment. The project team comes from industry elites in many regions of the world. After long-term efforts, the current basic application model has achieved the standards for urban landing applications.
+
+HyperCube is the product of industry-university-research cooperation. The HyperCube team has established a solid cooperative relationship with well-known investment institutions such as Oxford University, Cambridge University, Imperial College, IEEE, Grayscale Investment, Coinbase Investment, Rothschild Family Fund, Pantera Investment, Ark Investment, etc.
 
 
 ### University of Cambridge
