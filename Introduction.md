@@ -28,11 +28,12 @@ HyperCube positions itself as a free and open source platform where anyone can a
 
 ## Compared with other public chains, what are the advantages of HyperCube (XPZ) public chain?
 
-The core founder John Casper has been looking for a way to make a decentralized node network comparable to the performance of a single node in the past 4 years, since he proposed the core idea of ​​HyperCube in 2017. This is a quality that no other major blockchain can achieve. HyperCube's goal is to achieve this goal.
+Since we first introduced the basic concept of HyperCube in 2017, the core team at HyperCube Lab has been working on finding a solution to have a decentralized node network function on par with a single node for the past four years. This is a characteristic that no other major blockchain is capable of matching. The achievement of this aim is the ultimate goal of HyperCube.
 
-Proof-of-work-based systems, such as Bitcoin and Ethereum, can process approximately 10 transactions per second (TPS). Tendermint and other practical Byzantine Fault Tolerance (PBFT)-based Proof of Stake (PoS) systems support 1,000 TPS for 100–200 nodes. In the current testnet iteration, the PBFT-like PoS blockchain HyperCube can support more than 50,000 TPS and more than 100 nodes, making it the highest-performing blockchain and the world's first network-scale decentralized network.
+Since its inception, the HyperCube team, which is comprised of pioneering technical experts from organizations such as the IEEE, Amazon, Netflix, Intel, Netscape, and Google, has been concentrating on the technology required to build HyperCube in order to meet these ground-breaking performance specifications.
 
-Since its inception, the HyperCube team—composed of pioneering technical experts from IEEE, Amazon, Netflix, Intel, Netscape, and Google—has been focusing on the technology needed to build HyperCube to meet these breakthrough performance standards.
+The transaction processing speed of proof-of-work-based systems like Bitcoin and Ethereum is approximately ten times faster than that of traditional systems (TPS). Tendermint and other practical Byzantine Fault Tolerance (PBFT)-based Proof of Stake (PoS) systems support 1,000 TPS for 100–200 nodes, and other PBFT-based systems support 2,000 TPS for 100–200 nodes. With more than 50,000 transactions per second (TPS) and more than 100 nodes in its current testnet iteration, the PBFT-like proof-of-work blockchain HyperCube is the world's fastest blockchain and the world's first network-scale decentralized network.
+
 
 ## Partners of HyperCube
 
